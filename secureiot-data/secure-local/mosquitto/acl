@@ -1,0 +1,7 @@
+# Telegraf peut seulement LIRE les mesures des capteurs
+user telegraf
+topic read sensors/#
+
+# Chaque capteur peut seulement ÉCRIRE sur SON propre topic
+# (%u = nom du certificat : s01 ne peut écrire que sur sensors/s01/telemetry)
+pattern write sensors/%u/telemetry

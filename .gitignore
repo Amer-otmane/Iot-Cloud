@@ -1,0 +1,9 @@
+.aws/
+.codex/
+.agents/
+*.bundle
+__pycache__/
+*.key
+*.pem
+infra/terraform/output_infos.txt
+SecureIoT-Compte-rendu-Ilyas-BOULAID.pdf

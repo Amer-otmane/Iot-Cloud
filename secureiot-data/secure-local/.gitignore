@@ -1,0 +1,3 @@
+# Ne jamais versionner les secrets ni les clés privées
+secrets/
+certs/
